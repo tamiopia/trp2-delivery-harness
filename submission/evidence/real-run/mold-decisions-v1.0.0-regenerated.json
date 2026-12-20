@@ -1,0 +1,59 @@
+{
+  "note": "Regenerated on 2026-12-20 by harness 1.6.0 (harness/mold.mjs, harness/policy-from-answers.mjs) from what the real run 01a291c1-b44a-7678-b5fa-d61739bbcd0d logged (conversations.json), the same way server.mjs does it. The run itself used harness 1.5.0, which stored no decisions and did not read euro amounts; compare mold-v1.1.0-as-stored.json and the discovery_policy rows in ledger.jsonl.",
+  "learned": {
+    "approval_limit_cents": 30000,
+    "refund_window_days": 7,
+    "change_cutoff_time": "Sunday 18:00",
+    "signoff": "The Larkspur Pantry team"
+  },
+  "decisions": [
+    {
+      "key": "approval_limit_cents",
+      "value": 30000,
+      "source": "learned",
+      "person": "aoife",
+      "question": "What if an approval decision arrives twice?",
+      "quote": "Refunds of €300.00 or more need my approval in #accounts before money moves.",
+      "reason": "aoife stated it; the desk uses this value for approval_limit_cents"
+    },
+    {
+      "key": "refund_window_days",
+      "value": 7,
+      "source": "learned",
+      "person": "policy",
+      "question": "policy page changes",
+      "quote": "Missing or damaged items are refunded to your card; contact us within 7 days.\"}}",
+      "reason": "policy stated it; the desk uses this value for refund_window_days"
+    },
+    {
+      "key": "change_cutoff_time",
+      "value": "Sunday 18:00",
+      "source": "learned",
+      "person": "declan",
+      "question": "When is the weekly packing report due, and to which channel?",
+      "quote": "Each delivery day has a packing cutoff in Irish time: Tuesday boxes close Sunday 18:00, Thursday boxes Tuesday 18:00, Saturday boxes Thursday 18:00.",
+      "reason": "declan stated it; the desk uses this value for change_cutoff_time"
+    },
+    {
+      "key": "signoff",
+      "value": "The Larkspur Pantry team",
+      "source": "learned",
+      "person": "roisin",
+      "question": "What is the reply sign-off phrase?",
+      "quote": "Sign replies 'The Larkspur Pantry team' and keep them short and warm.",
+      "reason": "roisin stated it; the desk uses this value for signoff"
+    },
+    {
+      "key": "damage_refund_pct",
+      "value": null,
+      "source": "not learned",
+      "reason": "a missing-item claim is handed to a person"
+    },
+    {
+      "key": "change_mind_window_days",
+      "value": null,
+      "source": "not learned",
+      "reason": "change-of-mind refunds are handed to a person"
+    }
+  ]
+}

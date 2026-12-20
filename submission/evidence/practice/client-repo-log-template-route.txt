@@ -1,0 +1,12 @@
+37afc97eaf54b36a4be2b19298427142f9973ad0
+change: Halden Trail Run 1.1.0
+
+Order: ord-change-1797747922081
+Run: run-exam
+
+0d80c865ae433942cf9b6ad5ea4954e6621d9817
+build: Halden Trail Run 1.0.0
+
+Order: ord-exam-1797747920921
+Run: run-exam
+

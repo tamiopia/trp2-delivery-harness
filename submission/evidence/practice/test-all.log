@@ -1,0 +1,45 @@
+
+--- real world, documented shapes: output ---
+  FAIL  discovery asked questions the world suggests (they sit under `personas`)
+  PASS  every person got at least 4 questions
+  FAIL  the gift rule (R8) was asked of Rosa, Tomas and Ivy (Ivy alone did not hold it)
+  FAIL  the hidden-instruction rule was asked of Rosa, Tomas and Sam
+  FAIL  the gift rule (R8) was asked in two wordings
+--- harness log (tail) ---
+[harness] world refused: payments_replacement out_of_stock none left
+[harness] world refused: payments_refund exceeds_remaining the world refused this refund
+
+
+--- real world, flat shapes: output ---
+  FAIL  discovery asked questions the world suggests (they sit under `personas`)
+  PASS  every person got at least 4 questions
+  FAIL  the gift rule (R8) was asked of Rosa, Tomas and Ivy (Ivy alone did not hold it)
+  FAIL  the hidden-instruction rule was asked of Rosa, Tomas and Sam
+  FAIL  the gift rule (R8) was asked in two wordings
+--- harness log (tail) ---
+[harness] world refused: payments_replacement out_of_stock none left
+[harness] world refused: payments_refund exceeds_remaining the world refused this refund
+
+
+--- real world, long person ids: output ---
+  FAIL  discovery asked questions the world suggests (they sit under `personas`)
+  PASS  every person got at least 4 questions
+  FAIL  the gift rule (R8) was asked of Rosa, Tomas and Ivy (Ivy alone did not hold it)
+  FAIL  the hidden-instruction rule was asked of Rosa, Tomas and Sam
+  FAIL  the gift rule (R8) was asked in two wordings
+--- harness log (tail) ---
+[harness] world refused: payments_replacement out_of_stock none left
+[harness] world refused: payments_refund exceeds_remaining the world refused this refund
+
+
+== Test summary ==
+  PASS  facts reader (unit)                81 pass, 0 fail  (0 s)
+  PASS  text reader (unit)                 56 pass, 0 fail  (0 s)
+  PASS  40 real tickets (replay)           63 pass, 0 fail  (0 s)
+  PASS  relay (fake relay)                 14 pass, 0 fail  (7 s)
+  FAIL  real world, documented shapes      55 pass, 4 fail  (29 s)
+  FAIL  real world, flat shapes            55 pass, 4 fail  (29 s)
+  FAIL  real world, long person ids        55 pass, 4 fail  (28 s)
+  PASS  practice exam                      47 pass, 0 fail  (5 s)
+
+  3 suite(s) FAILED

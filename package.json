@@ -1,0 +1,27 @@
+{
+  "name": "trp2-delivery-harness",
+  "private": true,
+  "type": "module",
+  "description": "A delivery harness for TRP2 Sim Hours: one signed MCP front door, discovery, mold, builder, gate, blue-green deploy, and a ledger of every stage.",
+  "scripts": {
+    "world": "node local-sim/world.mjs",
+    "world:real": "node local-sim/world-real.mjs",
+    "world:ai": "node local-sim/world-ai.mjs",
+    "ai:shift": "node local-sim/ai-shift.mjs",
+    "harness": "node harness/server.mjs",
+    "probe": "node local-sim/simhours.mjs probe",
+    "run": "node local-sim/simhours.mjs run",
+    "examples": "node local-sim/simhours.mjs examples",
+    "test": "node tools/test-all.mjs",
+    "exam:init": "node local-sim/simhours-self.mjs init",
+    "exam:contract": "node local-sim/simhours-self.mjs contract",
+    "exam:start": "node local-sim/simhours-self.mjs start",
+    "exam:shift": "node local-sim/simhours-self.mjs shift",
+    "exam:change": "node local-sim/simhours-self.mjs change",
+    "exam:grade": "node local-sim/simhours-self.mjs grade",
+    "exam:submit": "node local-sim/simhours-self.mjs submit",
+    "test:quick": "node tools/test-all.mjs --quick",
+    "ledger:report": "node tools/ledger-report.mjs"
+  },
+  "version": "1.6.0"
+}
